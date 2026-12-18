@@ -11,7 +11,9 @@ const LOOK = 7;
 const ENTRY = -0.03;
 const MAXPOS = 4;
 const HOLD = 8;
-const TRAIL = 0.01;
+// Revised: 0.8% trail locks in a washout bounce sooner; hourly bars give
+// back gains quickly, so bank the reversal rather than riding it down.
+const TRAIL = 0.008;
 const STOP = -0.04;
 const SLIP = 300;
 
